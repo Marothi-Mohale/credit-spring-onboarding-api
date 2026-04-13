@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CreditSpring.Api/CreditSpring.Api.csproj" />
+    <Project Path="src/CreditSpring.Application/CreditSpring.Application.csproj" />
+    <Project Path="src/CreditSpring.Contracts/CreditSpring.Contracts.csproj" />
+    <Project Path="src/CreditSpring.Domain/CreditSpring.Domain.csproj" />
+    <Project Path="src/CreditSpring.Infrastructure/CreditSpring.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CreditSpring.IntegrationTests/CreditSpring.IntegrationTests.csproj" />
+    <Project Path="tests/CreditSpring.UnitTests/CreditSpring.UnitTests.csproj" />
+  </Folder>
+</Solution>
